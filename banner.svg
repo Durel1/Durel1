@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+<title>Durel Kenfack | AI and Data Science · Full-stack development · Cloud infrastructure</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#081527"/><stop offset="1" stop-color="#113653"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#387ac9" stop-opacity="0"/><stop offset=".52" stop-color="#55efdb"/><stop offset="1" stop-color="#819aff"/></linearGradient>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#92d7fb" opacity=".21"/></pattern>
+</defs>
+<style>
+@keyframes show {0%,28%{opacity:1}33%,95%{opacity:0}100%{opacity:1}}
+.b,.c{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.a,.b,.c{animation:show 12s infinite}
+.b{animation-delay:-8s}.c{animation-delay:-4s}}
+</style>
+<rect width="1000" height="250" rx="22" fill="url(#bg)"/>
+<rect x="535" y="12" width="459" height="226" fill="url(#grid)"/>
+<g fill="none" stroke-width="1.55">
+<path d="M550 245 C720 225 740 -140 1030 125" stroke="url(#ink)" opacity="0.4"/>
+<path d="M550 242 C720 214 740 -128 1030 131" stroke="url(#ink)" opacity="0.42300000000000004"/>
+<path d="M550 239 C720 203 740 -116 1030 137" stroke="url(#ink)" opacity="0.446"/>
+<path d="M550 236 C720 192 740 -104 1030 143" stroke="url(#ink)" opacity="0.46900000000000003"/>
+<path d="M550 233 C720 181 740 -92 1030 149" stroke="url(#ink)" opacity="0.492"/>
+<path d="M550 230 C720 170 740 -80 1030 155" stroke="url(#ink)" opacity="0.515"/>
+<path d="M550 227 C720 159 740 -68 1030 161" stroke="url(#ink)" opacity="0.538"/>
+<path d="M550 224 C720 148 740 -56 1030 167" stroke="url(#ink)" opacity="0.561"/>
+<path d="M550 221 C720 137 740 -44 1030 173" stroke="url(#ink)" opacity="0.5840000000000001"/>
+<path d="M550 218 C720 126 740 -32 1030 179" stroke="url(#ink)" opacity="0.607"/>
+<path d="M550 215 C720 115 740 -20 1030 185" stroke="url(#ink)" opacity="0.63"/>
+<path d="M550 212 C720 104 740 -8 1030 191" stroke="url(#ink)" opacity="0.653"/>
+<path d="M550 209 C720 93 740 4 1030 197" stroke="url(#ink)" opacity="0.676"/>
+<path d="M550 206 C720 82 740 16 1030 203" stroke="url(#ink)" opacity="0.6990000000000001"/>
+<path d="M550 203 C720 71 740 28 1030 209" stroke="url(#ink)" opacity="0.722"/>
+<path d="M550 200 C720 60 740 40 1030 215" stroke="url(#ink)" opacity="0.745"/>
+<path d="M550 197 C720 49 740 52 1030 221" stroke="url(#ink)" opacity="0.768"/>
+<path d="M550 194 C720 38 740 64 1030 227" stroke="url(#ink)" opacity="0.791"/>
+<path d="M550 191 C720 27 740 76 1030 233" stroke="url(#ink)" opacity="0.8140000000000001"/>
+<path d="M550 188 C720 16 740 88 1030 239" stroke="url(#ink)" opacity="0.837"/>
+<path d="M550 185 C720 5 740 100 1030 245" stroke="url(#ink)" opacity="0.86"/>
+<path d="M550 182 C720 -6 740 112 1030 251" stroke="url(#ink)" opacity="0.883"/>
+<path d="M550 179 C720 -17 740 124 1030 257" stroke="url(#ink)" opacity="0.906"/>
+<path d="M550 176 C720 -28 740 136 1030 263" stroke="url(#ink)" opacity="0.929"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="49" y="60" font-size="17" letter-spacing="3.5" fill="#a2c6e7">ESIEA  /  ENGINEERING STUDENT</text>
+<text x="45" y="138" font-size="68" letter-spacing="-2" font-weight="700" fill="#f3f8ff">Durel Kenfack</text>
+<g fill="#69e8db" font-size="30">
+<text x="49" y="197" class="a">AI &amp; Data Science</text>
+<text x="49" y="197" class="b">Full-stack development</text>
+<text x="49" y="197" class="c">Cloud infrastructure</text>
+</g></g></svg>
