@@ -1,15 +1,14 @@
-<h1 align="center">Hi, I'm Durel Kenfack 👋</h1>
-<p align="center"><strong>AI &amp; Data Science · Full-stack development</strong><br>Fourth-year engineering student at ESIEA, France</p>
+<img width="100%" src="./banner.svg" alt="Durel Kenfack · AI and Data Science · Full-stack development · Cloud infrastructure">
 
 <p align="center">
+  <a href="https://mon-port-folio-black.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-087E83?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/durel-kenfack-017b952a1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://github.com/Durel1?tab=repositories"><img src="https://img.shields.io/badge/Repositories-20364C?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
-  <a href="https://github.com/Durel1/ai-jobs-ha"><img src="https://img.shields.io/badge/AI_Jobs_Dashboard-087E83?style=for-the-badge" alt="AI Jobs Dashboard"></a>
+  <a href="https://github.com/Durel1/Mon_PortFolio/blob/main/public/CV_Durel_Kenfack_stage.pdf"><img src="https://img.shields.io/badge/CV_in_French-263C59?style=for-the-badge&amp;logo=readme&amp;logoColor=white" alt="CV in French (PDF)"></a>
 </p>
 
-## 👨🏾‍💻 About me
+## 👋 About me
 
-I build tools that help people explore data and interact with software. Two of my recent projects took me from analyzing **1,500 AI job listings** to controlling a **physical robot** with natural language.
+I’m a fourth-year engineering student at **ESIEA**, specializing in **Artificial Intelligence and Data Science**. I use my full-stack development experience to turn data into working applications. My recent projects include a dashboard for exploring **1,500 AI job listings** and a server that lets me control a **physical robot** using natural language.
 
 I’m looking for an **internship in AI, data science or software engineering** during the 2026–27 academic year and a **work-study position (alternance) starting in September 2027**. [Let’s connect on LinkedIn →](https://www.linkedin.com/in/durel-kenfack-017b952a1/)
 
@@ -59,3 +58,6 @@ I’m looking for an **internship in AI, data science or software engineering** 
 
 </details>
 
+## 📊 GitHub activity
+
+[![GitHub statistics, programming languages by code size and animated contribution calendar](./activity.svg)](https://github.com/Durel1?tab=repositories)
