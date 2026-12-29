@@ -2,7 +2,7 @@
 <title>Public repositories, language mix by bytes and contribution calendar</title>
 <rect width="1000" height="434" fill="#09182a" rx="22"/>
 <style>@keyframes scan{from{transform:translateX(0)}to{transform:translateX(900px)}} @media(prefers-reduced-motion:no-preference){#scan{animation:scan 12s ease-in-out infinite alternate}}</style>
-<text x="40" y="51" fill="#f1f8ff" font-size="35">92</text>
+<text x="40" y="51" fill="#f1f8ff" font-size="35">94</text>
 <text x="40" y="78" fill="#b2c7dc" font-size="17">Contributions · 1 yr</text>
 <text x="280" y="51" fill="#f1f8ff" font-size="35">32</text>
 <text x="280" y="78" fill="#b2c7dc" font-size="17">Public repos</text>
@@ -29,7 +29,7 @@
 <rect x="660.00" y="175" width="12.00" height="12" rx="3" fill="#95aabd"/>
 <text x="682" y="187" fill="#b2c7dc" font-size="17">Other  4.3%</text>
 <text x="40" y="235" fill="#54ded6" font-size="16">CONTRIBUTIONS</text>
-<text x="700" y="235" fill="#b2c7dc" font-size="16">2025-12-28   —   2026-12-28</text>
+<text x="700" y="235" fill="#b2c7dc" font-size="16">2025-12-28   —   2026-12-29</text>
 <rect x="40.00" y="254" width="15.00" height="15" rx="3" fill="#20344b"/>
 <rect x="40.00" y="272" width="15.00" height="15" rx="3" fill="#20344b"/>
 <rect x="40.00" y="290" width="15.00" height="15" rx="3" fill="#20344b"/>
@@ -395,7 +395,8 @@
 <rect x="925.28" y="344" width="15.00" height="15" rx="3" fill="#20344b"/>
 <rect x="925.28" y="362" width="15.00" height="15" rx="3" fill="#20344b"/>
 <rect x="942.64" y="254" width="15.00" height="15" rx="3" fill="#20344b"/>
-<rect x="942.64" y="272" width="15.00" height="15" rx="3" fill="#138687"/>
+<rect x="942.64" y="272" width="15.00" height="15" rx="3" fill="#22bcaf"/>
+<rect x="942.64" y="290" width="15.00" height="15" rx="3" fill="#20344b"/>
 <rect id="scan" x="40" y="250" width="16" height="131" rx="4" fill="#ffffff" opacity=".14"/>
 <text x="40" y="410" fill="#b2c7dc" font-size="15">Public, non-fork repositories  ·  Languages by code size</text>
 <text x="726" y="410" fill="#b2c7dc" font-size="14">Daily contributions</text>
